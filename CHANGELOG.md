@@ -4,7 +4,7 @@
 
 ### Added
 
-- Firefox support: the manifest now has a Firefox add-on ID, a minimum version (Firefox 140) and a data collection declaration, so the extension can be signed by Mozilla and installed permanently. It passes `web-ext lint` with no warnings.
+- Firefox support: the manifest now has a Firefox add-on ID, a minimum version (Firefox 140) and a data collection declaration, so the extension can be signed by Mozilla and installed permanently. It passes `web-ext lint` with no errors.
 - The command-line tool has the extension's search modes: `--mode nearby|day|obs|big` (or `-m`).
 - The extension runs on iNaturalist network sites such as `mexico.inaturalist.org`, and opens searches on the site you're on.
 - `build-zip.sh` also builds `dist/genus-proximity-finder-<version>.zip`, with `manifest.json` at the top level, for uploading to addons.mozilla.org or the Chrome Web Store.

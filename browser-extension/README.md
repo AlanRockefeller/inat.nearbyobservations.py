@@ -97,11 +97,14 @@ This works immediately, but Firefox removes the extension when it restarts, so y
 
 Regular Firefox only installs extensions that Mozilla has signed. Firefox Developer Edition, Nightly and ESR let you turn that check off:
 
-1. In the address bar, type `about:config`, press **Enter**, and accept the warning.
-2. Search for `xpinstall.signatures.required` and set it to **false**.
-3. Go to `about:addons`, click the gear icon, choose **Install Add-on From File…**, and select `browser-extension.zip`.
+1. From the top of the project, run `./build-zip.sh`. It creates `dist/genus-proximity-finder-<version>.zip`. If you can't run the script, zip the files inside the `browser-extension` folder yourself, so that `manifest.json` is at the top level of the zip.
+2. In the address bar, type `about:config`, press **Enter**, and accept the warning.
+3. Search for `xpinstall.signatures.required` and set it to **false**.
+4. Go to `about:addons`, click the gear icon, choose **Install Add-on From File…**, and select the zip from step 1.
 
 This turns off signature checks for every add-on, not just this one.
+
+Don't use `browser-extension.zip` in step 4. Its files are inside a folder, so Firefox reports it as corrupt.
 
 ---
 
