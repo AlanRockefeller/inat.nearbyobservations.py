@@ -42,7 +42,7 @@ You will need:
 - Chrome (or a Chrome-based browser) **or** Firefox
 - For Chrome, the extension folder on your computer (downloaded from GitHub or provided as a ZIP)
 
-**Using Firefox?** Skip to Step 3.
+**Using Firefox?** Skip to Step 3. You only need the files from Step 1 for a temporary install.
 
 ---
 
@@ -97,9 +97,10 @@ Firefox doesn't update this extension automatically. To get a newer version, ins
 
 Firefox removes the extension when it restarts, so you'll need to load it again each time.
 
-1. In the address bar, type `about:debugging#/runtime/this-firefox` and press **Enter**.
-2. Click **Load Temporary Add-on…**
-3. Open the **`browser-extension`** folder and select the file named **`manifest.json`**.
+1. Get the extension files (Step 1).
+2. In the address bar, type `about:debugging#/runtime/this-firefox` and press **Enter**.
+3. Click **Load Temporary Add-on…**
+4. Open the **`browser-extension`** folder and select the file named **`manifest.json`**.
 
 ---
 
