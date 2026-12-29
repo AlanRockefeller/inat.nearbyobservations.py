@@ -35,12 +35,14 @@ The panel stays out of the way when you expand an observation photo: the enlarge
 ## Before you start (important)
 
 This extension is **not** installed from the Chrome Web Store or Firefox Add-ons store.  
-That means you install it manually from the files, one time.
+That means you install it manually, one time.
 
 You will need:
 - A computer (Windows / Mac / Linux)
 - Chrome (or a Chrome-based browser) **or** Firefox
-- The extension folder on your computer (downloaded from GitHub or provided as a ZIP)
+- For Chrome, the extension folder on your computer (downloaded from GitHub or provided as a ZIP)
+
+**Using Firefox?** Skip to Step 3. You only need the files from Step 1 for a temporary install.
 
 ---
 
@@ -79,32 +81,26 @@ If it worked, it will have a name and an “Enabled” toggle.
 
 Firefox needs version **140 or newer**.
 
-### Temporary install (any Firefox)
+### Permanent install
 
-This works immediately, but Firefox removes the extension when it restarts, so you'll need to load it again each time.
+1. Open the [latest release](https://github.com/AlanRockefeller/inat.nearbyobservations.py/releases/latest) in Firefox.
+2. Under **Assets**, click the file ending in **`.xpi`**.
+3. When Firefox asks, allow the site to install it and click **Add**.
 
-1. Open Firefox.
-2. In the address bar, type:  
-   `about:debugging#/runtime/this-firefox`  
-   and press **Enter**.
+✅ **You should see the extension listed at `about:addons`.** Mozilla has signed it, so it stays installed when Firefox restarts.
+
+If Firefox downloads the file instead of installing it, go to `about:addons`, click the gear icon, choose **Install Add-on From File…**, and select the `.xpi`.
+
+Firefox doesn't update this extension automatically. To get a newer version, install the `.xpi` from the latest release again.
+
+### Temporary install (for trying out your own changes)
+
+Firefox removes the extension when it restarts, so you'll need to load it again each time.
+
+1. Get the extension files (Step 1).
+2. In the address bar, type `about:debugging#/runtime/this-firefox` and press **Enter**.
 3. Click **Load Temporary Add-on…**
-4. Open the **`browser-extension`** folder.
-5. Select the file named **`manifest.json`**.
-
-✅ **You should see the extension listed as a temporary add-on.**
-
-### Permanent install (Firefox Developer Edition, Nightly or ESR only)
-
-Regular Firefox only installs extensions that Mozilla has signed. Firefox Developer Edition, Nightly and ESR let you turn that check off:
-
-1. From the top of the project, run `./build-zip.sh`. It creates `dist/genus-proximity-finder-<version>.zip`. If you can't run the script, zip the files inside the `browser-extension` folder yourself, so that `manifest.json` is at the top level of the zip.
-2. In the address bar, type `about:config`, press **Enter**, and accept the warning.
-3. Search for `xpinstall.signatures.required` and set it to **false**.
-4. Go to `about:addons`, click the gear icon, choose **Install Add-on From File…**, and select the zip from step 1.
-
-This turns off signature checks for every add-on, not just this one.
-
-Don't use `browser-extension.zip` in step 4. Its files are inside a folder, so Firefox reports it as corrupt.
+4. Open the **`browser-extension`** folder and select the file named **`manifest.json`**.
 
 ---
 
@@ -142,4 +138,4 @@ After changing anything in `browser-extension/`, run `./build-zip.sh` from the t
 ---
 
 —Alan Rockefeller  
-November 9, 2026
+December 28, 2026

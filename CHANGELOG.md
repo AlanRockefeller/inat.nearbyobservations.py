@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.3.1 - 2026-12-28
+
+### Changed
+
+- Firefox: each release now includes an `.xpi` signed by Mozilla, which installs permanently in regular Firefox. The install instructions use it, and no longer involve turning off signature checks.
+
+The extension works the same as in 1.3.
+
 ## 1.3 - 2026-11-12
 
 ### Added

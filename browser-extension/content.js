@@ -1,8 +1,8 @@
 // Genus Proximity Finder for iNaturalist - Content Script
 //
-// By Alan Rockefeller - November 12, 2026
+// By Alan Rockefeller - December 28, 2026
 //
-// Version 1.3
+// Version 1.3.1
 
 // iNaturalist rank_level of a genus. Anything with a lower level (subgenus,
 // section, complex, species, hybrid, subspecies, variety, form...) sits inside
